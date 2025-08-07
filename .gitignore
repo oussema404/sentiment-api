@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+
+.env
+venv
+
+# Test reports, coverage
+htmlcov/
+.coverage
+*.cover
+.cache
+.pytest_cache/
+
+# GitHub actions temporary files
+.github/workflows/__pycache__/
