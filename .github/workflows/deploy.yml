@@ -6,10 +6,10 @@ on:
 
 jobs:
   test-and-build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     env:
-      IMAGE_NAME: your-dockerhub-username/your-image-name
+      IMAGE_NAME: pika44/fastapi-microservice-1
 
     steps:
       - name: Checkout code
@@ -18,7 +18,8 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
-          python-version: 3.10
+          python-version: '3.10'
+          allow-prereleases: false
 
       - name: Install dependencies
         run: |
